@@ -1,0 +1,21 @@
+{
+  "name": "lazor-dark--theme",
+  "displayName": "Lazor Dark  Theme",
+  "description": "custom dart theme handmade ",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Lazor Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Lazor Dark-color-theme.json"
+      }
+    ]
+  }
+}
